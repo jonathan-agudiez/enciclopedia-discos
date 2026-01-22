@@ -1,0 +1,37 @@
+:root {
+  /* altura del footer, usada en index.css para cálculos de layout */
+  --footer-h: 64px;
+}
+
+/* Barra de footer fija abajo
+   Aplica tanto a .footer (proyecto antiguo) como a .pie (App.jsx actual) */
+.footer,
+.pie {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--footer-h);
+  display: flex;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid var(--border);
+  box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.05);
+  z-index: 40;
+}
+
+/* Contenedor interno del footer
+   Aplica tanto a .footer-container (proyecto pelis)
+   como a .footer-contenido (componente actual) */
+.footer-container,
+.footer-contenido {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.95rem;
+}

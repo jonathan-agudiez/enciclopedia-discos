@@ -1,0 +1,24 @@
+{
+  "discos": [
+    {
+      "id": 2,
+      "nombre": "Thriller modificado de prueba",
+      "caratula": "https://upload.wikimedia.org/wikipedia/en/5/55/Michael_Jackson_-_Thriller.png",
+      "grupo": "Michael Jackson",
+      "anio": "1982",
+      "genero": "Pop",
+      "localizacion": "ES-002AB",
+      "prestado": true
+    },
+    {
+      "id": 3,
+      "nombre": "Juanito Valderrama",
+      "caratula": "https://hips.hearstapps.com/ellees.h-cdn.co/assets/15/37/768x999/768x999-37d78ocio-mejores-portadas-discos-historia-aladdin-sane-1973-11626827-1-esl-es-aladdin-sane-1973-jpg.jpg",
+      "grupo": "The Beattles",
+      "anio": "1987",
+      "genero": "Rock",
+      "localizacion": "ES-001AA",
+      "prestado": false
+    }
+  ]
+}
